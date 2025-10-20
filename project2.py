@@ -7,7 +7,7 @@ try:
     connection = mysql.connector.connect(host='localhost',
                                          database='project2',
                                          user='root',
-                                         password='1@@Brandon15')
+                                         password='password')
     
     #Question_1
     print("\n")
@@ -233,4 +233,5 @@ finally:
     if connection.is_connected():
         cursor.close()
         connection.close()
+
         print("MySQL connection is closed")
